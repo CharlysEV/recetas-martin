@@ -9,4 +9,4 @@ Las recetas de casa, tal como las cuenta cada cual. Si las haces, nos encantará
 - [Turrón de chocolate](turron.md)
 - [Roscón de Reyes](roscon.md)
 - [Torrijas](torrijas.md)
-- [Bizcocho de yogur](bizcoho.md)
+- [Bizcocho de yogur](bizcocho.md)
